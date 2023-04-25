@@ -20,7 +20,7 @@ npm run build
 git clone https://github.com/NFDI4Chem/ontology-elements.git
 cd ontology-elements
 # run a local server
-npm install --global http-server
+# npm install --global http-server
 http-server ./
 ```
 
