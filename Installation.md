@@ -14,7 +14,7 @@ npm run dev
 npm run build
 ```
 
-### Test components
+### Demo
 
 ```bash
 git clone https://github.com/NFDI4Chem/ontology-elements.git
